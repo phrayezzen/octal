@@ -73,7 +73,7 @@ export function NumPad({
             className={`
               font-['Press_Start_2P']
               text-lg
-              py-4
+              py-5 sm:py-4
               border-4
               border-[#1a1c2c]
               ${bgColor}
